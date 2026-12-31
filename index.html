@@ -3,8 +3,42 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Youth Crusaders — Rescue. Restore. Renew.</title>
-<meta name="description" content="Youth Crusaders is a Christ-centered 501(c)(3) in Evansville, Indiana serving at-risk and incarcerated youth through mentorship. Rescue. Restore. Renew." />
+<title>Youth Crusaders | Evansville Youth Ministry | Rescue. Restore. Renew.</title>
+<meta name="description" content="Youth Crusaders is a Christ-centered Evansville youth ministry. Since 2017 we have served youth ages 12 to 17 every Thursday and Sunday. Rescue. Restore. Renew." />
+<link rel="canonical" href="https://youthcrusaders.org/" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Youth Crusaders" />
+<meta property="og:title" content="Youth Crusaders | Evansville Youth Ministry | Rescue. Restore. Renew." />
+<meta property="og:description" content="Christ-centered Evansville youth ministry serving youth ages 12 to 17 every Thursday and Sunday since 2017." />
+<meta property="og:url" content="https://youthcrusaders.org/" />
+<meta property="og:image" content="https://youthcrusaders.org/logo-black.jpeg" />
+<meta property="og:locale" content="en_US" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Youth Crusaders | Evansville Youth Ministry | Rescue. Restore. Renew." />
+<meta name="twitter:description" content="Christ-centered Evansville youth ministry serving youth ages 12 to 17 every Thursday and Sunday since 2017." />
+<meta name="twitter:image" content="https://youthcrusaders.org/logo-black.jpeg" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "NGO",
+  "name": "Youth Crusaders",
+  "url": "https://youthcrusaders.org/",
+  "email": "youthcrusadersevv@gmail.com",
+  "telephone": "+1-812-204-7400",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "6534 Toney Lane",
+    "addressLocality": "Evansville",
+    "addressRegion": "IN",
+    "postalCode": "47715",
+    "addressCountry": "US"
+  },
+  "sameAs": [
+    "https://www.facebook.com/youthcrusadersevansville",
+    "https://www.instagram.com/youthcrusadersevv"
+  ]
+}
+</script>
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet" />
 <style>
   :root {
@@ -332,6 +366,35 @@
     font-size: 1.05rem;
   }
   .donate-box .fineprint { color: rgba(255,255,255,0.6); font-size: 0.92rem; margin-top: 26px; margin-bottom: 0; }
+  .give-methods {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+    margin-top: 32px;
+    text-align: left;
+  }
+  .give-method {
+    background: rgba(255,255,255,0.04);
+    border: 1px solid rgba(200,167,68,0.35);
+    border-radius: 8px;
+    padding: 20px 22px;
+  }
+  .give-method h3 {
+    color: var(--gold);
+    font-size: 1.25rem;
+    margin-bottom: 8px;
+  }
+  .give-method p {
+    font-size: 1rem;
+    margin-bottom: 0;
+    color: rgba(255,255,255,0.88);
+  }
+  .give-method a {
+    color: var(--gold);
+    font-weight: 700;
+    text-decoration: none;
+  }
+  .give-method a:hover { color: var(--white); }
   .placeholder-note {
     display: inline-block;
     margin-top: 18px;
@@ -341,6 +404,25 @@
     padding: 6px 14px;
     border-radius: 4px;
   }
+
+  /* ---------- Contact ---------- */
+  .contact-details {
+    margin: 0 auto 28px;
+    max-width: 520px;
+    text-align: center;
+  }
+  .contact-details p { margin-bottom: 8px; font-size: 1.12rem; }
+  .contact-details a {
+    color: var(--gold-dark);
+    font-weight: 700;
+    text-decoration: none;
+  }
+  .contact-details a:hover { color: var(--black); }
+  .footer-brand address a {
+    color: rgba(255,255,255,0.75);
+    text-decoration: none;
+  }
+  .footer-brand address a:hover { color: var(--gold); }
 
   /* ---------- Footer (multi-column) ---------- */
   footer {
@@ -426,6 +508,8 @@
     .nav-links .nav-donate { margin: 8px 24px 0; text-align: center; }
     section { padding: 60px 0; }
     .footer-grid { grid-template-columns: 1fr; gap: 32px; }
+    .give-methods { grid-template-columns: 1fr; }
+    .donate-box { padding: 36px 20px; }
   }
 </style>
 </head>
@@ -450,14 +534,14 @@
 <section class="hero" id="home">
   <div class="hero-content">
     <img src="logo-white-transparent.png" alt="Youth Crusaders" class="hero-logo" />
-    <p class="intro">A Christ-centered ministry walking alongside at-risk and incarcerated youth in Evansville, Indiana.</p>
+    <h1>Youth Crusaders</h1>
+    <p class="intro">We are a Christ-centered Evansville youth ministry. We serve youth ages 12 to 17. Since 2017, we have gathered every Thursday and Sunday for worship, Bible study, and mentoring.</p>
     <div class="value-words">
       <span>Rescue.</span><span class="sep">•</span><span>Restore.</span><span class="sep">•</span><span>Renew.</span>
     </div>
 
     <div class="hero-ctas">
-      <!-- PLACEHOLDER: replace href="https://www.paypal.com/ncp/payment/QAVVSDB33P4RJ" with your donation link -->
-      <a href="https://www.paypal.com/ncp/payment/QAVVSDB33P4RJ" class="btn btn-large">Donate</a>
+      <a href="#donate" class="btn btn-large">Donate</a>
       <a href="#get-involved" class="btn btn-large">Get Involved</a>
       <a href="#about" class="btn btn-large">Who We Are</a>
     </div>
@@ -473,7 +557,7 @@
       <div class="gold-rule"></div>
     </div>
     <div class="featured-text">
-      <p>Youth Crusaders exists to <strong>rescue, restore, and renew</strong> at-risk and incarcerated youth through Christ-centered mentorship. We meet young people in some of the hardest moments of their lives and walk alongside them with the love, truth, and hope of the Gospel.</p>
+      <p>Youth Crusaders exists to <strong>rescue, restore, and renew</strong> incarcerated and at-risk youth ages 12 to 17. Since 2017, we have shown up every Thursday and Sunday with worship, Bible study, and mentoring. We meet young people in some of the hardest moments of their lives and walk alongside them with the love, truth, and hope of the Gospel.</p>
       <p>Rooted in the promise of Isaiah 61 — to bring good news to the broken and freedom to the captive — we believe no young person is beyond the reach of God's grace. Through consistent relationships and faithful presence, we help youth find a new path forward.</p>
     </div>
     <div class="featured-image">
@@ -497,14 +581,14 @@
         <div class="card-num">01</div>
         <div class="card-body">
           <h3>Youth Care Center</h3>
-          <p>We hold regular services at the Youth Care Center, bringing worship, encouragement, and the message of the Gospel to youth in detention.</p>
+          <p>Every Thursday and Sunday, we gather at the Youth Care Center for worship, Bible study, and mentoring with youth in detention.</p>
         </div>
       </div>
       <div class="card">
         <div class="card-num">02</div>
         <div class="card-body">
           <h3>United Methodist Youth Home</h3>
-          <p>We provide ongoing programming and mentorship at the United Methodist Youth Home, building lasting relationships that point young people toward restoration.</p>
+          <p>We also serve youth at the United Methodist Youth Home with worship, Bible study, and mentoring. We build lasting relationships that point young people toward restoration.</p>
         </div>
       </div>
       <div class="card">
@@ -529,7 +613,7 @@
     <div class="cta-banner">
       <p>You don't have to have all the answers — you just have to show up. Whether you can mentor, volunteer at a service, or partner with us in prayer and support, there's a place for you on this mission. Together we can help rescue, restore, and renew the next generation.</p>
       <div style="display:flex; gap:16px; justify-content:center; flex-wrap:wrap;">
-        <a href="https://docs.google.com/forms/d/1V9zML0BOyfi6oy0yakt2pQmF8nZpX36Y6jJcjdHSBgQ/edit" target="_blank" rel="noopener" class="btn btn-large">Volunteer</a>
+        <a href="https://docs.google.com/forms/d/1V9zML0BOyfi6oy0yakt2pQmF8nZpX36Y6jJcjdHSBgQ/viewform" target="_blank" rel="noopener" class="btn btn-large">Volunteer</a>
         <a href="https://docs.google.com/forms/d/e/1FAIpQLSdVTukNMAMB-RUc5m_IIJ0QqF2vDjs8YI5ZX_Lu4ZnngMk4YQ/viewform?usp=publish-editor" target="_blank" rel="noopener" class="btn btn-large">Partner With Us</a>
       </div>
     </div>
@@ -548,6 +632,16 @@
       <p>Your generosity puts mentors in front of youth who need them most. Every gift directly supports our work at the Youth Care Center and the United Methodist Youth Home.</p>
       <p>Youth Crusaders is a registered <strong>501(c)(3)</strong> nonprofit organization.</p>
       <a href="https://www.paypal.com/ncp/payment/QAVVSDB33P4RJ" target="_blank" rel="noopener" class="btn btn-large">Donate Now</a>
+      <div class="give-methods">
+        <div class="give-method">
+          <h3>Venmo</h3>
+          <p>Give through Venmo at <a href="https://venmo.com/u/YouthCrusaders" target="_blank" rel="noopener">@YouthCrusaders</a>. The account shows as Youth Crusaders Inc.</p>
+        </div>
+        <div class="give-method">
+          <h3>Check</h3>
+          <p>Make checks payable to Youth Crusaders. Mail them to 6534 Toney Lane, Evansville, IN 47715.</p>
+        </div>
+      </div>
       <p class="fineprint">Youth Crusaders is a 501(c)(3) tax-exempt organization. No goods or services are provided in exchange for contributions. Please retain your receipt for tax purposes.</p>
     </div>
   </div>
@@ -563,16 +657,18 @@
       <p class="lead">We'd love to hear from you — whether you're interested in volunteering, partnering, or just learning more.</p>
     </div>
     <div class="cta-banner">
-      <p style="margin-bottom:24px;">
-        <strong>Youth Crusaders</strong><br />
-        6534 Toney Lane, Evansville, IN 47711
-      </p>
+      <div class="contact-details">
+        <p><strong>Youth Crusaders</strong></p>
+        <p>6534 Toney Lane, Evansville, IN 47715</p>
+        <p>Email: <a href="mailto:youthcrusadersevv@gmail.com">youthcrusadersevv@gmail.com</a></p>
+        <p>Phone: <a href="tel:+18122047400">812-204-7400</a></p>
+      </div>
       <div class="social-icons">
         <a href="https://www.facebook.com/youthcrusadersevansville/?sk=directory_contact_info" target="_blank" rel="noopener" class="social-icon-link">
           <img src="canva-facebook-logo-MAGzNqKrzKM.png.webp" alt="Facebook" />
           <span>Facebook</span>
         </a>
-        <a href="mailto:youthcrusadersecc@gmail.com" class="social-icon-link">
+        <a href="mailto:youthcrusadersevv@gmail.com" class="social-icon-link">
           <img src="email icon.png" alt="Email" />
           <span>Email</span>
         </a>
@@ -594,7 +690,9 @@
         <p class="tag">RESCUE. RESTORE. RENEW.</p>
         <address>
           6534 Toney Lane<br />
-          Evansville, IN 47711<br />
+          Evansville, IN 47715<br />
+          <a href="mailto:youthcrusadersevv@gmail.com">youthcrusadersevv@gmail.com</a><br />
+          <a href="tel:+18122047400">812-204-7400</a><br />
           A 501(c)(3) Nonprofit • EIN 84-1880699
         </address>
       </div>
@@ -611,6 +709,8 @@
         <h4>Connect</h4>
         <ul>
           <li><a href="#contact">Contact</a></li>
+          <li><a href="mailto:youthcrusadersevv@gmail.com">Email</a></li>
+          <li><a href="tel:+18122047400">812-204-7400</a></li>
           <li><a href="https://www.facebook.com/youthcrusadersevansville/?sk=directory_contact_info" target="_blank" rel="noopener">Facebook</a></li>
           <li><a href="https://www.instagram.com/youthcrusadersevv/" target="_blank" rel="noopener">Instagram</a></li>
         </ul>
